@@ -328,6 +328,12 @@ h2 {
   z-index: 2;
   border: 1px solid transparent;
 }
+.link-identity {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 0.85rem;
+}
 .contact-link:hover {
   background: #161616;
   border-color: var(--accent);
@@ -349,6 +355,11 @@ h2 {
   letter-spacing: 0.1em;
   text-transform: uppercase;
   transition: all 0.2s ease;
+}
+.link-detail {
+  color: var(--muted);
+  font-family: var(--mono);
+  font-size: 0.7rem;
 }
 .link-arrow {
   color: var(--muted);
